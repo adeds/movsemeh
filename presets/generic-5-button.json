@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "preset": "generic-5-button",
+  "name": "Generic 5-button mouse",
+  "countsPerCm": 0,
+  "mappings": [
+    {
+      "name": "Forward side button (Safari/Finder need a shortcut)",
+      "trigger": { "type": "button", "button": 4 },
+      "action": { "type": "passthrough" },
+      "apps": {
+        "com.apple.Safari": { "type": "key", "key": "]", "modifiers": ["cmd"] },
+        "com.apple.finder": { "type": "key", "key": "]", "modifiers": ["cmd"] }
+      }
+    },
+    {
+      "name": "Back side button (Safari/Finder need a shortcut)",
+      "trigger": { "type": "button", "button": 3 },
+      "action": { "type": "passthrough" },
+      "apps": {
+        "com.apple.Safari": { "type": "key", "key": "[", "modifiers": ["cmd"] },
+        "com.apple.finder": { "type": "key", "key": "[", "modifiers": ["cmd"] }
+      }
+    },
+    {
+      "name": "Middle button: click, or hold and drag left/right to switch Spaces",
+      "trigger": { "type": "button", "button": 2 },
+      "action": { "type": "spaceGesture", "cmPerStep": 3, "deadzoneCm": 0.5 }
+    }
+  ]
+}
